@@ -1,5 +1,5 @@
 * Machine learning propensity score weights in Stata: GBM with pystacked
-* NOT YET TESTED. Needs Stata 16 or later, Python, and scikit-learn 0.24 or newer
+* Example code: test and adapt it before use. Needs Stata 16 or later, Python, and scikit-learn 0.24 or newer
 * (see -help pystacked-). Uses neighborhood_sim.csv, made by ps-ml-example.R.
 
 ssc install pystacked

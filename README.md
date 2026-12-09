@@ -10,7 +10,7 @@ The example uses simulated data that looks like a neighborhood study: 2,000 olde
 |---|---|
 | [`ps-ml-example.R`](ps-ml-example.R) | Simulates the data, builds logistic regression and GBM weights, checks balance with cobalt, and estimates the effect. Also plots the results of 60 simulated samples. |
 | [`ps-ml-more-methods.R`](ps-ml-more-methods.R) | Adds random forest, BART, lasso and Super Learner weights on the same data, and compares balance and estimates across all six methods. |
-| [`ps-ml-gbm.do`](ps-ml-gbm.do) | A Stata version with GBM weights through `pystacked`. Not tested yet. |
+| [`ps-ml-gbm.do`](ps-ml-gbm.do) | A Stata version with GBM weights through `pystacked`. Shared as an example; it still needs testing and adaptation. |
 | [`neighborhood_sim.csv`](neighborhood_sim.csv) | The simulated data (one row per person). |
 | [`sim-60-estimates.csv`](sim-60-estimates.csv) | Saved estimates from 60 simulated samples (unweighted, logistic, GBM). |
 | [`sim-all-methods.csv`](sim-all-methods.csv) | Saved estimates from 32 simulated samples for all six methods. |
@@ -42,7 +42,7 @@ The Stata do-file needs Stata 16 or later, Python and scikit-learn 0.24 or newer
 
 ## Software
 
-Tested with R 4.5.3, WeightIt 2.2.0, cobalt 5.1.0, gbm 2.3.1, ranger 0.18.0, dbarts 0.9.33, glmnet 5.0 and SuperLearner 2.0-41. The Stata code has not been tested yet.
+Tested with R 4.5.3, WeightIt 2.2.0, cobalt 5.1.0, gbm 2.3.1, ranger 0.18.0, dbarts 0.9.33, glmnet 5.0 and SuperLearner 2.0-41. The Stata code is shared as an example and still needs testing and adaptation. Machine learning weights are much easier to run in R than in Stata.
 
 ## References
 
