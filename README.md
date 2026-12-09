@@ -1,6 +1,6 @@
 # Machine learning propensity score weights: R and Stata examples
 
-Code and simulated data for the blog post [Machine learning propensity scores: when they help, and how to check](LINK-TO-BLOG-POST).
+Code and simulated data for the blog post [Machine learning propensity scores: when they help, and how to check](https://www.jiao-yu.me/post/ml-propensity-scores/).
 
 The example uses simulated data that looks like a neighborhood study: 2,000 older adults, an indicator for living in a disadvantaged neighborhood, and a cognition score in standard deviation units. Because the data are simulated, the true effect is known (-0.20 SD), so you can see how close each set of weights gets.
 
