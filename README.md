@@ -8,12 +8,12 @@ The example uses simulated data that looks like a neighborhood study: 2,000 olde
 
 | File | What it does |
 |---|---|
-| `ps-ml-example.R` | Simulates the data, builds logistic regression and GBM weights, checks balance with cobalt, and estimates the effect. Also plots the results of 60 simulated samples. |
-| `ps-ml-more-methods.R` | Adds random forest, BART, lasso and Super Learner weights on the same data, and compares balance and estimates across all six methods. |
-| `ps-ml-gbm.do` | A Stata version with GBM weights through `pystacked`. Not tested yet. |
-| `neighborhood_sim.csv` | The simulated data (one row per person). |
-| `sim-60-estimates.csv` | Saved estimates from 60 simulated samples (unweighted, logistic, GBM). |
-| `sim-all-methods.csv` | Saved estimates from 32 simulated samples for all six methods. |
+| [`ps-ml-example.R`](ps-ml-example.R) | Simulates the data, builds logistic regression and GBM weights, checks balance with cobalt, and estimates the effect. Also plots the results of 60 simulated samples. |
+| [`ps-ml-more-methods.R`](ps-ml-more-methods.R) | Adds random forest, BART, lasso and Super Learner weights on the same data, and compares balance and estimates across all six methods. |
+| [`ps-ml-gbm.do`](ps-ml-gbm.do) | A Stata version with GBM weights through `pystacked`. Not tested yet. |
+| [`neighborhood_sim.csv`](neighborhood_sim.csv) | The simulated data (one row per person). |
+| [`sim-60-estimates.csv`](sim-60-estimates.csv) | Saved estimates from 60 simulated samples (unweighted, logistic, GBM). |
+| [`sim-all-methods.csv`](sim-all-methods.csv) | Saved estimates from 32 simulated samples for all six methods. |
 
 ## Variables in `neighborhood_sim.csv`
 
